@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openreview-alert"
+version = "1.0.0"
+description = "Audible alerts for OpenReview decisions and new forum replies"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["openreview-py==2.6.3"]
+keywords = ["openreview", "notifications", "peer-review"]
+
+[project.urls]
+Repository = "https://github.com/qirunzeng/openreview-alert"
+
+[project.scripts]
+openreview-alert = "openreview_alert:main"
+
+[tool.setuptools]
+py-modules = ["openreview_alert"]

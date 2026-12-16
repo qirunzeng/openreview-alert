@@ -1,0 +1,8 @@
+--forum
+YOUR_FORUM_ID
+--event
+decision
+--interval
+180
+--status-file
+watch.status
